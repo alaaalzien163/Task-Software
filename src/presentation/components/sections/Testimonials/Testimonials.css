@@ -1,0 +1,187 @@
+.testimonials {
+  background: #F9FAFB;
+}
+
+.testimonials__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.testimonials__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.testimonials__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.testimonials__subtitle {
+  font-size: 1.125rem;
+  color: #6B7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.testimonials__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.testimonials__stat {
+  padding: 2rem;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+}
+
+.testimonials__stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4F46E5;
+  margin-bottom: 0.5rem;
+}
+
+.testimonials__stat-label {
+  color: #6B7280;
+  font-size: 1rem;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.testimonials__card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.testimonials__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-color: #4F46E5;
+}
+
+.testimonials__card-stars {
+  color: #FBBF24;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.testimonials__card-text {
+  color: #4B5563;
+  font-style: italic;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+
+.testimonials__card-author {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.testimonials__card-avatar {
+  width: 60px;
+  height: 60px;
+  background: #4F46E5;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.testimonials__card-info {
+  flex: 1;
+}
+
+.testimonials__card-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 0.25rem;
+}
+
+.testimonials__card-role {
+  color: #6B7280;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.testimonials__card-company {
+  color: #4F46E5;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.testimonials__card-date {
+  color: #9CA3AF;
+  font-size: 0.75rem;
+}
+
+.testimonials__cta {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 24px;
+  border: 1px solid #E5E7EB;
+}
+
+.testimonials__cta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.testimonials__cta-description {
+  font-size: 1.125rem;
+  color: #6B7280;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.testimonials__cta-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .testimonials__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials__cta {
+    padding: 2rem 1rem;
+  }
+  
+  .testimonials__cta-actions {
+    flex-direction: column;
+  }
+}
